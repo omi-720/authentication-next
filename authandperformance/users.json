@@ -1,0 +1,50 @@
+[
+  {
+    "id": "175787267836857b7xlvf4",
+    "email": "admin@example.com",
+    "passwordHash": "$2b$12$UA0JrdqfsiR5ur8XswhcaO8eAwpL43OnQ9mWfiUj8BSklSVIEhUCG",
+    "role": "admin",
+    "preferences": {},
+    "createdAt": "2025-09-14T17:57:58.368Z"
+  },
+  {
+    "id": "17578726785687a2jbnhar",
+    "email": "user@example.com",
+    "passwordHash": "$2b$12$0o09ilO60KYQqvGLjIti7.PP1vTuDoRsrluG07QwhcN3E5792EJ92",
+    "role": "user",
+    "preferences": {},
+    "createdAt": "2025-09-14T17:57:58.568Z"
+  },
+  {
+    "id": "1757872782596",
+    "email": "raisumit299@gmail.com",
+    "passwordHash": "$2b$12$Rbtf5TS3ou4ofeD833b6q.H8zdDqTOcU5jo.69PYTCH2BxzRhoKqO",
+    "role": "user",
+    "preferences": {},
+    "createdAt": "2025-09-14T17:59:42.596Z"
+  },
+  {
+    "id": "1757873238469",
+    "email": "crce.9570.ce@gmail.com",
+    "passwordHash": "$2b$12$QbGs2n666.zzxiZY5/XOPONrwYBwY3vhZGCrUJl6B1io2dAh49bl6",
+    "role": "user",
+    "preferences": {},
+    "createdAt": "2025-09-14T18:07:18.469Z"
+  },
+  {
+    "id": "1757873407643",
+    "email": "raisumit28@gmail.com",
+    "passwordHash": "$2b$12$mrYVgRPT2aCunl9I2TBcCuiTTflVgHZxmGcPgwdRr8KfMMGKCYw..",
+    "role": "user",
+    "preferences": {},
+    "createdAt": "2025-09-14T18:10:07.643Z"
+  },
+  {
+    "id": "1757912650662",
+    "email": "rahulsunda@gmail.com",
+    "passwordHash": "$2b$12$rdZxdfE1946ZpjziSGPgbuys3RuViRDMrq3K88J82bOlAzbO2.uyG",
+    "role": "user",
+    "preferences": {},
+    "createdAt": "2025-09-15T05:04:10.662Z"
+  }
+]
